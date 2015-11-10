@@ -1,3 +1,7 @@
+This is a place to ask questions you'd like answered (and answer questions if you can!) about the Digital Humanities Slack. No question too simple! We're developing this as a resource to encourage those new to Slack and/or the digital humanities to join and participate in the Digital Humanities Slack.
+
+Join us at http://bit.ly/1jI8VUx if you're interested in or do digital humanities stuff (everyone is invited, no matter your experience/background/profession).
+
 #General questions
 
 What is Slack?
