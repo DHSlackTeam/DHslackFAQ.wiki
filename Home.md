@@ -47,3 +47,7 @@ Digital humanities is often abbreviated as "DH".
 Conference/org acronyms
 
 Bot, API, other channel terms
+
+Conference backchannel
+
+Hangout
